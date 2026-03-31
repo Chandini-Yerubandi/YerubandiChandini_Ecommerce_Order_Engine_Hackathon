@@ -36,7 +36,7 @@ class CartService {
    public static void removeFromCart(String user, String productId, int qty) {
     HashMap<String, Integer> userCart = getUserCart(user);
 
-    if (userCart == null) {  // <-- ADD THIS
+    if (userCart == null) { 
         System.out.println("Cart is empty for user: " + user);
         return;
     }
